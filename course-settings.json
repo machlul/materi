@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "github": {
+    "owner": "machlul",
+    "repo": "materi",
+    "branch": null
+  },
+  "courses": {
+    "logika": true,
+    "arsitektur": true,
+    "jaringan": true,
+    "sistem": true,
+    "statistika": true,
+    "technopreneurship": true
+  }
+}

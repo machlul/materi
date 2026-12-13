@@ -10,7 +10,7 @@
     "arsitektur": true,
     "jaringan": false,
     "sistem": false,
-    "statistika": true,
+    "statistika": false,
     "technopreneurship": true
   }
 }

@@ -8,7 +8,7 @@
   "courses": {
     "logika": true,
     "arsitektur": true,
-    "jaringan": true,
+    "jaringan": false,
     "sistem": true,
     "statistika": true,
     "technopreneurship": true

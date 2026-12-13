@@ -1,0 +1,79 @@
+/* Shared 16:9 canvas for every current and future lesson. */
+:root{--slide-width:1280;--slide-height:720}
+.slide-stage{position:relative;width:100%;background:transparent;touch-action:pan-y}
+.slide-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:2px solid var(--deep);border-radius:9px;background:var(--paper);box-shadow:5px 5px 0 #183b2e}
+.slide-frame .lesson-slide,.read-mode .slide-frame .lesson-slide{position:absolute;inset:0 auto auto 0;width:1280px;height:720px;min-height:0!important;max-height:720px;margin:0!important;border:0!important;border-radius:0;box-shadow:none!important;overflow:hidden;transform-origin:top left;display:block;font-size:24px;line-height:1.5}
+.slide-frame .slide-inner{position:absolute;top:0;left:0;width:1280px;height:auto;min-height:0!important;padding:42px 48px;transform-origin:top left}
+.slide-frame .lesson-slide h1,.read-mode .slide-frame .lesson-slide h1{font-size:44px;line-height:1.13;margin:0 0 22px}
+.slide-frame .lesson-slide h2{font-size:34px}.slide-frame .lesson-slide h3{font-size:27px;line-height:1.2;margin:16px 0 10px}
+.slide-frame .lesson-slide p{font-size:25px;line-height:1.5;margin:10px 0 15px}
+.slide-frame .lesson-slide .slide-lead{font-size:29px;line-height:1.4;max-width:none}
+.slide-frame .lesson-slide .slide-kicker{font-size:20px;line-height:1.4;margin-bottom:15px}
+.slide-frame .lesson-slide li{font-size:24px;line-height:1.5;margin:8px 0}
+.slide-frame .lesson-slide .small,.slide-frame .lesson-slide .caption,.slide-frame .lesson-slide figcaption{font-size:20px;line-height:1.4}
+.slide-frame .lesson-slide .tag{font-size:20px;line-height:1.4}
+.slide-frame .lesson-slide .math-display{font-size:42px;line-height:1.3;margin:18px 0}
+.slide-frame .lesson-slide .formula{font-size:32px;line-height:1.4}
+.slide-frame .lesson-slide .quote{font-size:29px;line-height:1.5;padding:22px}
+.slide-frame .lesson-slide .callout{padding:16px 20px;margin:18px 0}
+.slide-frame .lesson-slide table{font-size:23px;line-height:1.4;min-width:0!important}
+.slide-frame .lesson-slide th{font-size:21px}.slide-frame .lesson-slide td,.slide-frame .lesson-slide th{padding:10px 13px;line-height:1.4}
+.slide-frame .lesson-slide .table-wrap{margin:16px 0}
+.slide-frame .lesson-slide .grid,.slide-frame .lesson-slide .truth-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.slide-frame .lesson-slide .truth-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.slide-frame .lesson-slide .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.slide-frame .lesson-slide .visual-pair,.slide-frame .lesson-slide .story,.slide-frame .lesson-slide .quadrants,.slide-frame .lesson-slide .logic-lab{grid-template-columns:1fr 1fr;gap:24px}
+.slide-frame .lesson-slide .outcomes,.slide-frame .lesson-slide .operator-wall{grid-template-columns:repeat(3,1fr);gap:18px}
+.slide-frame .lesson-slide .concept-tile{padding:22px}.slide-frame .lesson-slide .card{padding:20px}
+.slide-frame .lesson-slide .concept-tile h3{margin-top:6px}.slide-frame .lesson-slide .operator-wall small{font-size:21px}
+.slide-frame .lesson-slide .truth-card p,.slide-frame .lesson-slide .quiz-item label,.slide-frame .lesson-slide .quiz-item legend,.slide-frame .lesson-slide summary{font-size:23px;line-height:1.45}
+.slide-frame .lesson-slide .reading-note{font-size:22px}.slide-frame .lesson-slide .reading-note summary{font-size:22px}
+.slide-frame .lesson-slide .tool-btn,.slide-frame .lesson-slide .btn,.slide-frame .lesson-slide button,.slide-frame .lesson-slide select{font-size:22px;line-height:1.4;min-height:48px}
+.slide-frame .lesson-slide .status-line{font-size:22px}.slide-frame .lesson-slide .quiz-pager .btn{font-size:21px}
+.slide-frame .lesson-slide .sim{padding:22px;margin:18px 0}.slide-frame .lesson-slide .product-icon{height:125px}
+.slide-frame .lesson-slide .count-hero strong{font-size:70px}.slide-frame .lesson-slide .count-hero span{font-size:22px}
+.slide-frame .lesson-slide .gate-flow small{font-size:21px}.slide-frame .lesson-slide .gate-flow>div{font-size:30px}
+.slide-frame .lesson-slide .cover-meta{gap:30px}.slide-frame .lesson-slide .circuit figcaption{font-size:19px}
+.slide-frame .lesson-slide .definition-rows dt{font-size:32px}.slide-frame .lesson-slide .definition-rows dd{font-size:24px}
+.read-mode .slide-frame{margin:0 0 25px;box-shadow:none}.read-mode .deck{max-width:1250px}
+/* One cover master: every position is shared, only lesson text changes. */
+.slide-frame .cover-slide .slide-inner{height:720px!important;min-height:720px!important;padding:0;display:block;transform:none!important;left:0!important;top:0!important;text-align:center}
+.slide-frame .cover-slide .slide-inner>*{position:absolute;margin:0!important}
+.slide-frame .cover-slide .unusida-cover-logo{left:535px;top:24px;width:210px;height:97px;object-fit:contain}
+.slide-frame .cover-slide .slide-kicker{left:80px;top:140px;width:1120px;height:28px;font-size:20px;line-height:28px}
+.slide-frame .cover-slide h1{left:60px;top:191px;width:1160px;height:130px;font-size:57px;line-height:1.1;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.slide-frame .cover-slide .cover-subtitle{left:100px;top:333px;width:1080px;height:32px;font-size:23px;line-height:32px;letter-spacing:.14em}
+.slide-frame .cover-slide .cover-rule{left:592px;top:390px;width:96px;height:5px}
+.slide-frame .cover-slide .cover-university{left:100px;top:420px;width:1080px;height:112px;font-size:24px!important;line-height:1.55}
+.slide-frame .cover-slide .cover-teacher{left:100px;top:555px;width:1080px;height:78px}
+.slide-frame .cover-slide .cover-teacher>span{display:block;font-size:21px;line-height:28px}
+.slide-frame .cover-slide .cover-teacher p{margin:7px 0 0;font-size:25px;line-height:33px}
+.slide-frame .cover-slide .cover-course{left:100px;top:661px;width:1080px;height:31px;font-size:22px!important;line-height:31px}
+/* Fullscreen contains the stage only; no navigation, toolbar or menu. */
+.slide-stage:fullscreen,.slideshow-mode .slide-stage{width:100vw;height:100dvh;padding:0;margin:0;background:#050a08;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.slideshow-mode .slide-stage{position:fixed;inset:0;z-index:1000;touch-action:none}
+.slide-stage:fullscreen .slide-frame,.slideshow-mode .slide-stage .slide-frame{flex:none;margin:0;border:0;border-radius:0;box-shadow:none}
+.slideshow-mode .site-header,.slideshow-mode .course-sidebar,.slideshow-mode .course-toolbar,.slideshow-mode .deck-controls,.slideshow-mode .slide-progress,.slideshow-mode .shortcut-help,.slideshow-mode .site-footer,.slideshow-mode #screen-status{display:none!important}
+.slideshow-mode{overflow:hidden}
+@media print{.slide-stage{display:block!important;width:auto!important;height:auto!important;background:white!important;position:static!important;overflow:visible!important}.slide-frame,.read-mode .slide-frame{display:block!important;position:relative;width:100%;aspect-ratio:16/9;border:0!important;box-shadow:none!important;border-radius:0;break-after:page;margin:0!important;overflow:hidden!important}.slide-frame .lesson-slide{display:block!important;break-before:auto!important;break-after:auto!important;border:0!important}.deck{max-width:none!important}.slide-progress,.deck-controls{display:none!important}}
+
+.slide-frame .lesson-slide .lab-workspace{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.slide-frame .lesson-slide .lab-workspace .logic-lab{padding:18px;gap:15px;margin:16px 0;grid-template-columns:1fr 1fr}.slide-frame .lesson-slide .lab-workspace .lab-inputs{min-width:0;gap:9px}.slide-frame .lesson-slide .lab-workspace .switch{padding:9px 12px}.slide-frame .lesson-slide .lab-workspace button,.slide-frame .lesson-slide .lab-workspace select{font-size:21px;min-height:46px}.slide-frame .lesson-slide .lab-workspace .lab-output{padding:6px}.slide-frame .lesson-slide .lab-workspace .lab-output p{font-size:22px;line-height:1.35}.slide-frame .lesson-slide .lab-workspace .lamp{width:76px;height:76px}.slide-frame .lesson-slide .lab-workspace .math-display{font-size:32px}.slide-frame .lesson-slide .lab-workspace table{font-size:22px;line-height:1.25}.slide-frame .lesson-slide .lab-workspace caption{font-size:20px;line-height:1.3;padding:10px}.slide-frame .lesson-slide .lab-workspace th{font-size:21px}.slide-frame .lesson-slide .lab-workspace td,.slide-frame .lesson-slide .lab-workspace th{padding:7px 10px;line-height:1.25}
+@media print{@page{size:13.333333in 7.5in;margin:0}.slide-stage{width:1280px!important}.slide-frame,.read-mode .slide-frame{width:1280px!important;height:720px!important}.shell,.site-main,.deck,.read-mode .deck{width:1280px!important;max-width:1280px!important;padding:0!important;margin:0!important}body{margin:0!important;padding:0!important}.overview,.plan-panel{max-width:1280px}}
+/* Closing master fills the same 16:9 canvas with large, fixed text. */
+.slide-frame .closing-slide .slide-inner{height:720px!important;min-height:720px!important;padding:0;display:block;transform:none!important;left:0!important;top:0!important;text-align:center;background:var(--pale)}
+.slide-frame .closing-slide .slide-inner>*{position:absolute;margin:0!important}
+.slide-frame .closing-slide .slide-kicker{left:60px;top:55px;width:1160px;height:35px;font-size:25px;line-height:35px}
+.slide-frame .closing-slide h1,.read-mode .slide-frame .closing-slide h1{left:50px;top:143px;width:1180px;height:140px;font-size:112px;line-height:1.15}
+.slide-frame .closing-slide .closing-question{left:60px;top:318px;width:1160px;height:80px;font-size:55px!important;line-height:1.2;font-weight:750}
+.slide-frame .closing-slide .cover-rule{left:565px;top:430px;width:150px;height:6px}
+.slide-frame .closing-slide .closing-prompt{left:70px;top:478px;width:1140px;height:90px;font-size:29px!important;line-height:1.5}
+.slide-frame .closing-slide .closing-teacher{left:70px;top:612px;width:1140px;height:80px;font-size:26px!important;line-height:1.45}
+.slide-frame .closing-slide .slide-inner:after{content:'';position:absolute;left:0;bottom:0;width:100%;height:16px;background:var(--green)}
+.simulation-hub{margin:35px 0;padding:25px;border:2px solid var(--deep);border-radius:12px;background:var(--paper)}.simulation-links{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.simulation-links article{padding:18px;background:var(--pale);border-radius:8px}.simulation-links h3{margin:0 0 10px}.simulation-links p{font-size:1rem}.simulation-links a{font-weight:700}.simulation-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.simulation-shortcuts a{font-size:.9rem;padding:7px 12px;border:1px solid var(--green);border-radius:6px;text-decoration:none;background:var(--pale);font-weight:700}@media(max-width:760px){.simulation-links{grid-template-columns:1fr}}
+.slideshow-mode .simulation-shortcuts{display:none!important}
+.course-introduction{padding:12px 0 25px}.overview .course-introduction h1{font-size:clamp(2.2rem,4vw,3.8rem);line-height:1.12;letter-spacing:-.04em;max-width:1000px;margin:8px 0 24px}.course-institution{font-size:1.5rem;font-weight:650;color:var(--green);line-height:1.5}.course-author{font-size:1.05rem;line-height:1.7;max-width:900px;margin-top:23px}@media(max-width:760px){.course-institution{font-size:1.2rem}.course-author{font-size:1rem}}
+
+/* Numbering stays on the slide in both reading and slideshow modes. */
+.slide-frame .lesson-slide .slide-page-number{position:absolute;right:24px;bottom:12px;z-index:4;font-size:22px;line-height:1.3;font-weight:650;font-variant-numeric:tabular-nums;color:var(--ink);padding:3px 10px;background:var(--paper);border-radius:3px;transform:none}
+.slide-frame .closing-slide .slide-page-number{bottom:19px}
+@media print{.slide-frame .lesson-slide .slide-page-number{display:block!important;color:#142f2b;background:#fff}}

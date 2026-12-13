@@ -1,0 +1,19 @@
+/* Classroom palette: forest green, pale blue and clean paper, without decorative gradients. */
+.slide-frame .lesson-slide.tone-mint{background:#e7f0e8;--paper:#f8fbf8;--pale:#d7e6da;--ink:#142f2b;--muted:#41594d;--green:#176349;--deep:#123b2f}
+.slide-frame .lesson-slide.tone-blue{background:#e7eff5;--paper:#f8fbfd;--pale:#d7e5ee;--ink:#193544;--muted:#435e6c;--green:#205c72;--deep:#173b4a}
+.slide-frame .lesson-slide.tone-forest{background:#143d32;--paper:#204c3e;--pale:#235241;--ink:#f4f8ef;--muted:#d2e3d5;--green:#dbeab3;--deep:#f4f8ef;--lime:#dbeab3}
+.slide-frame .tone-forest h1,.slide-frame .tone-forest h3,.slide-frame .tone-forest p,.slide-frame .tone-forest a{color:var(--ink)}
+.slide-frame .tone-forest .slide-kicker{color:#dbeab3}
+.predicate-columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:22px 0}.predicate-columns>div{border-top:3px solid var(--green);padding-top:10px}.predicate-columns h3{margin-top:6px!important}
+.slide-frame .lesson-slide .classroom-quote{font-size:58px;line-height:1.2;font-weight:700;margin:65px 0 28px;max-width:1050px}.slide-frame .lesson-slide .quote-credit{font-size:29px;font-weight:650}.slide-frame .lesson-slide .quote-application{font-size:31px;line-height:1.45;max-width:1050px;margin:36px 0}.tone-forest a{color:#e0ecbd}
+.quantifier-poster{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin:20px 0}.quantifier-poster>div{border-bottom:2px solid #a5bda6;padding-bottom:14px}.quantifier-poster b{font-size:130px;line-height:1.1;color:#dbeab3}.quantifier-poster h3{font-size:34px!important}
+.calculation-lines{border-left:5px solid var(--green);padding-left:25px;margin:25px 0}.calculation-lines p{font-size:30px!important;line-height:1.4!important}.calculation-lines b{display:inline-block;width:245px;font-size:23px;color:var(--green)}
+.predicate-controls{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:20px 0}.predicate-controls label{display:flex;align-items:center;gap:12px;font-weight:650}.predicate-controls select{padding:8px 13px;background:var(--paper);color:var(--ink)}.predicate-lab-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px}.slide-frame .predicate-lab-grid table{font-size:23px}.slide-frame .predicate-lab-grid th,.slide-frame .predicate-lab-grid td{padding:7px 10px}.predicate-lab-grid svg{width:100%;height:auto;background:var(--pale)}.slide-frame .lesson-slide #quant-result p{font-size:24px;line-height:1.4}#quant-result{padding:12px 16px;border-left:4px solid var(--green);margin-top:15px;background:var(--pale)}
+#order-matrix{max-width:900px;margin:20px auto}#order-matrix th,#order-matrix td{text-align:center}.matrix-toggle{min-width:120px;border:1px solid var(--green);background:var(--paper);color:var(--ink);font-weight:750}.matrix-toggle[aria-pressed=true]{background:var(--green);color:var(--paper)}#order-result{display:grid;grid-template-columns:1fr 1fr;gap:30px}#order-result>div{padding:12px 18px;background:var(--pale);border-left:4px solid var(--green)}.slide-frame .lesson-slide #order-result p{font-size:23px;line-height:1.4;margin:8px 0}
+.correction-list>div{display:grid;grid-template-columns:390px 1fr;gap:25px;border-top:1px solid var(--line);padding:14px 0}.correction-list h3,.correction-list p{margin:8px 0!important}
+.predicate-summary{display:grid;grid-template-columns:360px 1fr;gap:20px 35px;margin:45px 0}.predicate-summary dt{font-size:31px;font-weight:700;color:#dbeab3}.predicate-summary dd{font-size:29px;line-height:1.4;margin:0;padding-bottom:20px;border-bottom:1px solid #6d9180}
+
+/* Explicit slide color prevents body inheritance on dark backgrounds. */
+.slide-frame .lesson-slide.tone-forest{color:#f4f8ef}
+.slide-frame .tone-forest .predicate-summary dd{color:#f4f8ef}
+.slide-frame .tone-forest .predicate-summary dt{color:#dbeab3}

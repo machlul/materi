@@ -1,0 +1,11 @@
+const quantDomains={small:[1,2,3,4],mixed:[-2,-1,0,1,2],even:[2,4,6]};
+const quantPredicates={even:{label:'x genap',test:x=>x%2===0,reason:x=>x+' '+(x%2===0?'habis':'tidak habis')+' dibagi 2'},positive:{label:'x > 0',test:x=>x>0,reason:x=>x+' > 0'},square:{label:'x² ≤ 9',test:x=>x*x<=9,reason:x=>'('+x+')² = '+(x*x)+'; '+(x*x)+' ≤ 9'}};
+function quantSummary(values){return{all:values.every(Boolean),some:values.some(Boolean),trueCount:values.filter(Boolean).length,falseCount:values.filter(x=>!x).length};}
+function updateQuantifier(){const domain=quantDomains[$('quant-domain').value],pred=quantPredicates[$('quant-predicate').value],values=domain.map(pred.test),s=quantSummary(values),w=v=>v?'Benar':'Salah';
+ $('quant-table').innerHTML='<div class="table-wrap"><table><caption>Pemeriksaan '+pred.label+'</caption><thead><tr><th>x</th><th>Perhitungan</th><th>P(x)</th></tr></thead><tbody>'+domain.map((x,i)=>'<tr><td>'+x+'</td><td>'+pred.reason(x)+'</td><td>'+w(values[i])+'</td></tr>').join('')+'</tbody></table></div>';
+ const trueItems=domain.filter((_,i)=>values[i]),falseItems=domain.filter((_,i)=>!values[i]);
+ $('quant-result').innerHTML='<p><strong>∀x P(x): '+w(s.all)+'.</strong> '+(s.all?'Semua anggota memenuhi.':'Penyangkal: x = '+falseItems[0]+'.')+'</p><p><strong>∃x P(x): '+w(s.some)+'.</strong> '+(s.some?'Contoh yang memenuhi: x = '+trueItems[0]+'.':'Tidak ada anggota yang memenuhi.')+'</p>';
+ const n=domain.length;const width=310;
+ $('quant-chart').innerHTML='<svg viewBox="0 0 450 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+s.trueCount+' anggota memenuhi dan '+s.falseCount+' tidak memenuhi"><text x="15" y="28" font-size="22" fill="currentColor">Jumlah anggota dari '+n+' objek</text><text x="15" y="66" font-size="21" fill="currentColor">Benar</text><rect x="15" y="78" width="'+(s.trueCount/n*width)+'" height="25" fill="#176349"/><text x="'+(25+s.trueCount/n*width)+'" y="99" font-size="21" fill="currentColor">'+s.trueCount+'</text><text x="15" y="135" font-size="21" fill="currentColor">Salah</text><rect x="15" y="147" width="'+(s.falseCount/n*width)+'" height="25" fill="#ad4f40"/><text x="'+(25+s.falseCount/n*width)+'" y="168" font-size="21" fill="currentColor">'+s.falseCount+'</text></svg>';
+}
+$('quant-domain').onchange=updateQuantifier;$('quant-predicate').onchange=updateQuantifier;updateQuantifier();

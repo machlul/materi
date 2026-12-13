@@ -1,0 +1,33 @@
+PORTAL MATA KULIAH — MOCHAMMAD MACHLUL ALAMIN
+Pembaruan 13 Desember 2026
+
+CARA UNGGAH KE GITHUB
+1. Ekstrak ZIP ini.
+2. Buka atau buat repository GitHub. Untuk alamat pribadi utama, gunakan nama USERNAME.github.io (ganti USERNAME dengan nama akun).
+3. Unggah SELURUH ISI hasil ekstrak, termasuk index.html, semua HTML lain, folder assets, folder downloads, dan .nojekyll. index.html harus berada di akar repository, bukan dalam satu folder pembungkus tambahan. Jangan hanya mengunggah ZIP.
+4. Simpan melalui Commit changes.
+5. Settings > Pages > Build and deployment > Source: Deploy from a branch. Pilih branch yang berisi berkas (biasanya main), folder /(root), lalu Save.
+6. Setelah publikasi selesai, gunakan alamat yang ditampilkan GitHub pada halaman Pages.
+
+Panduan resmi: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+ISI PAKET
+- Portal enam mata kuliah dan keterangan semester.
+- Materi Logika Matematika 1–7 dan 9–15, informasi UTS/UAS, serta peta RPS.
+- Kontrak kuliah visual memakai aset dari PPT dosen minggu 1.
+- Satu pemilih simulasi pada setiap materi, termasuk satu simulasi kelas tambahan per materi.
+- Penunjuk laser pada presentasi web: klik Layar penuh, lalu Laser (L). Tekan L untuk mengaktifkan/menonaktifkan laser. Tombol Keluar (Esc) mengakhiri layar penuh.
+- Empat tugas individu: 1A, 1B, 1C, 2B. Dua tugas kelompok: 2A, 2C. Bentuknya mencakup hitungan manual, analisis kesalahan, rancangan rangkaian, presentasi, portofolio, dan proyek kecil.
+- Empat belas pasang PDF/PPT terbaru. Simulasi interaktif dan laser web digunakan melalui halaman HTML. File PPT tetap dapat memakai fitur penunjuk bawaan PowerPoint.
+- Materi mata kuliah lain masih berupa halaman persiapan.
+
+LOGIN DOSEN
+GitHub Pages menjalankan halaman statis. Login ChatGPT dan penyimpanan sakelar mata kuliah memerlukan server. Semua kartu mata kuliah ditampilkan pada versi GitHub Pages ini. Halaman pengaturan menjelaskan keterbatasan tersebut dan menautkan portal versi server. Pengaturan versi server tidak mengubah kartu pada GitHub Pages.
+
+TAUTAN SIMULASI DI PPT/PDF
+Tautan yang tercantum di PPT/PDF masih menuju portal versi server. Pada GitHub Pages, buka simulasi melalui pemilih simulasi di halaman materi. Tautan pada PPT dapat diperbarui setelah alamat GitHub final ditentukan.
+
+SOAL TUGAS
+Soal tetap terkunci dengan kata sandi yang telah disepakati. Jangan mengunggah skrip penyusun soal atau kode server ke repository publik. Paket ini hanya berisi berkas website yang siap digunakan.
+
+Buka index.html setelah mengekstrak ZIP untuk melihat halaman utama. Untuk pemakaian kelas, gunakan alamat HTTPS GitHub Pages agar fitur browser tersedia penuh.

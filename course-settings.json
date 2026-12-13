@@ -9,7 +9,7 @@
     "logika": true,
     "arsitektur": true,
     "jaringan": false,
-    "sistem": true,
+    "sistem": false,
     "statistika": true,
     "technopreneurship": true
   }
